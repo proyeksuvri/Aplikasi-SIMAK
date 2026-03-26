@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:00_DATAAppSistemKeuanganUINPalopoapp-simak -type f -name *auth* -o -name *login* -o -name *supabase*)"
+    ]
+  }
+}
